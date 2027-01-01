@@ -1,28 +1,37 @@
 # 염승빈 · Seungbeen Yeom
 
-웹과 앱을 만드는 개발자입니다. 직접 써 보면서 사용자가 어디서 막히는지, 어떤 수고를 덜어 줄 수 있을지 고민합니다.
+**Product Engineer · Web & Mobile**  
+사용자가 막히는 지점을 찾아 흐름을 제안하고, AI로 빠르게 만들되 실기·테스트로 끝까지 검증합니다.
 
-[포트폴리오](https://luvoldfashioned.github.io/) · [이력서](https://luvoldfashioned.github.io/resume/) · [프로젝트 사례 5건 PDF](https://luvoldfashioned.github.io/portfolio.pdf)
+[포트폴리오](https://luvoldfashioned.github.io/) · [웹 이력서](https://luvoldfashioned.github.io/resume/) · [이력서 PDF](https://luvoldfashioned.github.io/resume.pdf) · [포트폴리오 PDF](https://luvoldfashioned.github.io/portfolio.pdf)
 
-## 프로젝트
+---
 
-**[쓰담](https://luvoldfashioned.github.io/#case2) · 스마트안경 음성 말벗**  
-안경 버튼 신호를 관찰해 대화 시작에 연결하고 Android 앱과 기록 서버를 개발했습니다. 첫 대화에서 말한 일정을 다음 대화에서 다시 듣는 과정까지 실제 안경으로 확인했습니다.  
-[회사 공식 활용 영상](https://youtu.be/NF0araMVGBg)
+## Selected Work
 
-**[검색 노출 진단 도구](https://luvoldfashioned.github.io/#case1) · 다단계 입력과 보고서**  
-이전 화면에 다녀오기만 해도 작성 내용이 사라지는 문제를 발견했습니다. 마지막 분석에 쓴 값과 비교해 같은 입력이면 기존 결과를 유지하도록 바꿨습니다.
+**[01. 쓰담](https://luvoldfashioned.github.io/#case1) · 스마트안경 기반 시니어 음성 말벗** (`Kotlin` · `Jetpack Compose` · `BLE` · `FastAPI` · `PostgreSQL`)  
+스마트안경 실시간 음성 대화부터 약속·식사·복약 추출, 보호자 3탭 대시보드, 클라우드(Cloud Run/EC2) 무선 배포·가족 격리까지 End-to-End 시제품을 구축했습니다.  
+[회사 공식 활용 영상 01:52 ↗](https://youtu.be/NF0araMVGBg)
 
-**[MakeAWish](https://luvoldfashioned.github.io/#case0) · 맞춤 케이크 주문 서비스**  
-구매자가 사진에서 바꿀 부분을 지정하고, 대화로 매장별 주문서를 채우도록 앱과 웹을 연결했습니다. 편집한 시안을 상담으로 넘기고, 별도 칸이 없는 주문 요청을 추가 요청란에 담도록 개선했습니다.  
-[편집과 상담 연결](https://github.com/makery-team/MakeAWish-FE/commit/f2eea8b) · [주문 항목 추출](https://github.com/makery-team/MakeAWish-AI/commit/41981a7)
+**[02. 검색 노출 진단 도구](https://luvoldfashioned.github.io/#case2) · AI 구현 의심·교차 검증 실무 개선** (`JavaScript` · `Python` · `FastAPI` · `unittest`)  
+AI 1차 구현의 입력 삭제 회귀와 SPA `llms.txt` 오탐, A4 인쇄 밀림을 실기·자동 테스트(수집 18건, 인쇄 78회)와 병렬 교차 검수로 해결하고 불필요한 과설계는 직접 거절했습니다.
 
-**[BIFUSION](https://luvoldfashioned.github.io/#case4) · 생의학 이미지 학습 도구**  
-작업 상태를 조회하지 못했을 때 임의로 50%가 표시되던 처리를 없애고, 통신 오류와 실제 작업 실패를 구분했습니다.  
-[진행 상태 처리 변경](https://github.com/NoDataNoLife/BIFUSION-FE/commit/03ed56d75dff4d27452aaad06110c1f3e44ce0d8)
+**[03. 스마트체어](https://luvoldfashioned.github.io/#case3) · 온보딩 UX 제안 및 Flutter 앱 개발** (`Flutter` · `Dart` · `REST API` · `Figma`)  
+의자 미보유자 진입 이탈 지점을 Figma 비교 시안으로 정리해 대표·고객사와 협의하고, 1,700줄 홈 화면 모듈화·전역 상태·폴더블 대응·계정별 로컬/서버 이력 통합을 구현했습니다.
 
-## 경험
+**[04. BIFUSION](https://luvoldfashioned.github.io/#case4) · 생의학 이미지 증강·학습·추론 웹 플랫폼** (`React` · `TypeScript` · `TanStack Query` · `Zustand`)  
+데이터셋 파이프라인 설정·레시피 공유 화면을 개발하고, 작업 상태 조회 실패 시 임의 50% 진행률을 표시하던 폴백을 제거해 통신 오류와 실제 작업 실패를 분리했습니다.  
+[배포 사이트 ↗](https://bifusion-fe-whb3.vercel.app/) · [진행 상태 처리 커밋 ↗](https://github.com/NoDataNoLife/BIFUSION-FE/commit/03ed56d75dff4d27452aaad06110c1f3e44ce0d8)
 
-- 모바일앱개발협동조합 · 국가근로장학생 · 웹과 모바일 앱 개발 및 스마트안경 R&D
-- 상명대학교 · 컴퓨터과학전공, 휴먼AI융합전공 복수전공
-- 주로 TypeScript, React, React Native를 사용하고 Flutter, Kotlin, FastAPI로도 프로젝트를 진행했습니다.
+**[05. MakeAWish](https://luvoldfashioned.github.io/#case5) · AI 맞춤형 케이크 O2O 주문 플랫폼** (`React Native` · `Expo` · `React` · `FastAPI` · `Gemini API` · `AWS S3`)  
+캔버스 AI 도안 합성(인페인팅)·S3/웹훅 연동, AI 점원 '지니' 대화형 동적 슬롯필링, 사장님 맞춤형 동적 주문서 웹을 하나의 주문 흐름으로 연결했습니다.  
+[도안 연속 편집 ↗](https://github.com/makery-team/MakeAWish-FE/commit/b6d101a) · [슬롯필링 보완 ↗](https://github.com/makery-team/MakeAWish-AI/commit/41981a7) · [AI S3·웹훅 PR ↗](https://github.com/makery-team/MakeAWish-AI/pull/5) · [시안 상담 전달 ↗](https://github.com/makery-team/MakeAWish-FE/commit/f2eea8b)
+
+---
+
+## Skills & Background
+
+- **Web & Mobile**: TypeScript · React · JavaScript · React Native (Expo) · Flutter (Dart) · TanStack Query · Zustand
+- **App & Server**: Kotlin · Jetpack Compose · Python · FastAPI · PostgreSQL · REST API · WebSocket · AWS S3
+- **Experience**: 모바일앱개발협동조합 국가근로장학생 (2026.09 – 현재)
+- **Education**: 상명대학교 서울캠퍼스 컴퓨터과학·휴먼AI융합 복수전공 (2027.02 졸업 예정) · 정보처리기사 (2026)
