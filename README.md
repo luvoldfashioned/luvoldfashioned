@@ -1,6 +1,6 @@
 # 염승빈 · Seungbeen Yeom
 
-React와 React Native를 주로 쓰는 웹·모바일 개발자입니다. AI 에이전트와 구현한 기능을 직접 써 보며 놓친 사용 조건을 찾고, 실제 기기와 브라우저에서 결과를 확인합니다.
+웹과 앱을 만드는 개발자입니다. 직접 써 보면서 사용자가 어디서 막히는지, 어떤 수고를 덜어 줄 수 있을지 고민합니다.
 
 [포트폴리오](https://luvoldfashioned.github.io/) · [이력서](https://luvoldfashioned.github.io/resume/) · [프로젝트 사례 5건 PDF](https://luvoldfashioned.github.io/portfolio.pdf)
 
